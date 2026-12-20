@@ -95,4 +95,4 @@ WebStyleAPI.exportCSS();
 
 ## License
 
-本项目采用 [MIT License](./LICENSE)。
+本项目采用 [MIT-NC（禁止商用）](./LICENSE)。
